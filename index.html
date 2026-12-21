@@ -1,80 +1,196 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy Policy | Finance Member</title>
-
+<title>Finance Member - Privacy Policy</title>
 <style>
 body {
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+  color: #263238;
+  background: #f5f7fa;
   margin: 0;
   padding: 20px;
-  background: #f4f6fb;
-  font-family: Arial, sans-serif;
-  color: #222;
-  line-height: 1.7;
 }
 .container {
   max-width: 850px;
-  margin: 25px auto;
+  margin: auto;
   background: white;
-  padding: 25px;
+  padding: 28px;
   border-radius: 12px;
 }
-h1, h2 { color: #142b50; }
+h1, h2 { color: #17365d; }
+h1 { text-align: center; }
+p, li { font-size: 15px; }
+.updated { text-align: center; color: #666; }
+a { color: #1565c0; }
 </style>
 </head>
-
 <body>
 <div class="container">
 
-<h1>Privacy Policy</h1>
-<h2>Finance Member</h2>
+<h1>Finance Member</h1>
+<h2>Privacy Policy</h2>
 
-<p><strong>Last Updated:</strong> December 21, 2026</p>
+<p class="updated">Last Updated: December 21, 2026</p>
 
-<h2>1. Introduction</h2>
 <p>
-Finance Member is a personal finance management application
-designed to help users organize and track their financial records.
+Finance Member ("we", "our", or "the App") is a personal finance
+management application. This Privacy Policy explains how information
+is handled when you use the application.
 </p>
 
-<h2>2. Information We Handle</h2>
+<h2>1. Information We Store</h2>
+
 <p>
-Users may enter information such as income, expenses,
-transaction records and other details within the application.
+The app does not currently provide user registration, login, or a
+user profile system.
 </p>
 
-<h2>3. Data Storage</h2>
 <p>
-The app's actual data storage methods and processing practices
-are being verified. This section will be updated before publication.
+Information entered by users may include:
+</p>
+<ul>
+<li>Income and expense records.</li>
+<li>Transaction amounts, dates, categories and notes.</li>
+<li>Recharge and bill payment details entered by the user.</li>
+<li>Trusted Wallet and redeem code records.</li>
+</ul>
+
+<p>
+These records are stored locally in the app's on-device Room/SQLite
+database named finance_member.db.
 </p>
 
-<h2>4. Data Sharing</h2>
+<h2>2. Local Data Storage</h2>
+
 <p>
-Any third-party services that process user information
-will be disclosed here after verification.
+The app currently stores its persistent application records in
+private app storage on the user's Android device.
 </p>
 
-<h2>5. Data Security</h2>
 <p>
-We aim to protect user information using appropriate
-security measures.
+The current version does not use an active Firebase, Firestore,
+Supabase, or other cloud database for storing these records.
 </p>
 
-<h2>6. Children's Privacy</h2>
+<h2>3. Data Sharing and External Services</h2>
+
 <p>
-Information about age restrictions and children's data handling
-will be provided in the final policy.
+In the currently connected version, the app does not send the
+stored personal finance records to an active external server.
 </p>
 
-<h2>7. Contact Us</h2>
 <p>
-For privacy-related questions, please contact:
+The app contains payment integration components, but live payment,
+bank linking, recharge, and bill payment services require authorised
+external providers and backend configuration. These services are
+not currently active in the connected application.
 </p>
-<p><strong>Email:</strong> umeshkumar38476@gmail.com</p>
+
+<p>
+If these services are enabled in a future version, this policy
+will be updated to explain the relevant data sharing and providers.
+</p>
+
+<h2>4. UPI and Payment Information</h2>
+
+<p>
+The app does not collect or store UPI PINs, ATM PINs, OTPs,
+or bank passwords.
+</p>
+
+<p>
+Live UPI payments, bank account linking, recharge fulfilment,
+and bill payments are not currently enabled in the connected build.
+</p>
+
+<h2>5. Analytics and Device Information</h2>
+
+<p>
+The current project does not include active analytics, advertising,
+or crash-reporting SDKs.
+</p>
+
+<p>
+The app may check which installed applications can handle UPI
+payment links on the device. This check is performed locally.
+</p>
+
+<h2>6. Data Backup</h2>
+
+<p>
+The Android application allows the operating system's app backup
+feature. Depending on Android version, device configuration,
+and user settings, some app data may be included in device backup.
+</p>
+
+<p>
+The app does not currently configure explicit database exclusion
+rules for its local database.
+</p>
+
+<h2>7. Data Export and Deletion</h2>
+
+<p>
+Users can export personal transaction records through the CSV
+export feature, where available, and choose a destination on
+their device.
+</p>
+
+<p>
+The current app does not provide an in-app option to delete all
+stored user data or individual transaction records.
+</p>
+
+<p>
+Uninstalling the application may remove its local app data.
+However, operating-system backups may affect whether data can
+be restored later.
+</p>
+
+<h2>8. Data Security</h2>
+
+<p>
+Application records are stored in Android app-private storage.
+However, the current project does not configure a dedicated
+database encryption library such as SQLCipher.
+</p>
+
+<p>
+Users should keep their devices secure and use appropriate
+device-level security settings.
+</p>
+
+<h2>9. Children's Privacy</h2>
+
+<p>
+The app is not designed to knowingly collect personal information
+from children. Parents or guardians who have privacy concerns
+may contact us using the email below.
+</p>
+
+<h2>10. Changes to This Policy</h2>
+
+<p>
+We may update this Privacy Policy when app features, data
+handling practices, or integrations change. The latest version
+will be published on this page.
+</p>
+
+<h2>11. Contact Us</h2>
+
+<p>
+For questions or privacy-related concerns, contact us at:
+</p>
+
+<p>
+<strong>Email:</strong>
+<a href="mailto:umeshkumar38476@gmail.com">
+umeshkumar38476@gmail.com
+</a>
+</p>
 
 </div>
 </body>
